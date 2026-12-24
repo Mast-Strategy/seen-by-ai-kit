@@ -81,8 +81,18 @@ Use `--page` for each page a customer, donor or person in need depends on. Then 
 
 ## 6. Report
 
-Write `search-audit/report.md`, following `references/report.md`. Give the user the stage they're at, what to do next, and the limits. Offer to draft the fixes. Don't publish them.
+Write `search-audit/report.md`, following `references/report.md`. Give the user the stage they're at, what to do next, and the limits.
+
+## 7. Fix list
+
+Write `search-audit/fixes.json`, following `references/fixes.md`, then run:
+
+```bash
+python3 <kit>/scripts/fixes.py write search-audit
+```
+
+It writes `fixes.md`, with one brief per fix, and `fixes.csv` for project boards. Show the user the questions that need an answer first, and never answer those yourself. Offer to draft the fixes that are ready. Don't publish them.
 
 ## Running it again
 
-Wait at least 30 days after the fixes. Copy `audit.json`, `questions.csv` and `facts.json` to a new dated folder and collect the same way. Change the questions or the assistants and the two runs can't be compared.
+Wait at least 30 days after the fixes. Copy `audit.json`, `questions.csv` and `facts.json` to a new dated folder and collect the same way. Change the questions or the assistants and the two runs can't be compared. Then run `fixes.py compare` to see what changed, as `references/fixes.md` explains.

@@ -9,7 +9,7 @@ Write for the owner or director. Plain words, short tables. Lead with what they 
 5. **What people get when they ask.** Two or three real questions and what came back.
 6. **Who gets named, and why.** Open the pages that were cited. Say what they have that this organization doesn't: a page for that exact service, a price, reviews, a listing.
 7. **Site and listings.** Problems only.
-8. **What to do, in order.** Three to seven actions. Each says which audience it helps, and names the page or listing, the change, and the finding behind it.
+8. **What to do, in order.** Three to seven actions. Each says which audience it helps, and names the page or listing, the change, and the finding behind it. Keep it short here. The full detail goes in the fix list (`references/fixes.md`).
 9. **Limits.** Date, assistants, samples per question, what wasn't checked, and how many answers were set aside.
 
 ## Choosing the actions

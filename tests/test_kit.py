@@ -1,5 +1,6 @@
 """Run: python3 tests/test_kit.py   (no internet, no accounts, nothing real is asked)"""
 import contextlib
+import csv
 import http.server
 import io
 import json
@@ -15,6 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import collect  # noqa: E402
+import fixes  # noqa: E402
 import kit  # noqa: E402
 import site_check  # noqa: E402
 
@@ -257,6 +259,60 @@ class Score(Folder):
         self.run_quiet(kit.pack)
         text = kit.read_text(self.path("paste-pack.md"))
         self.assertTrue(all(q["question"] in text for q in kit.read_questions(self.dir)))
+
+
+class Fixes(Folder):
+    def setUp(self):
+        super().setUp()
+        self.answer("n01", "No, only Denver.")
+        self.answer("c01", "Rival Pipes is best.")
+        self.fix = {"id": "area", "title": "State the service area", "change": "Add it.", "why": "=Claude said Denver.", "who": "writer",
+                    "answers": ["claude/n01"], "pages": ["https://example.com/service-area"], "done_when": "It's on the page.",
+                    "confirm": [{"ask": "Which towns?", "answer": ""}], "check_again": ["n01", "c01"]}
+
+    def build(self, *items):
+        self.save("fixes.json", json.dumps(items))
+        self.run_quiet(fixes.write_fixes)
+        with open(self.path("fixes.csv"), encoding="utf-8-sig", newline="") as f:
+            return kit.read_text(self.path("fixes.md")), list(csv.DictReader(f))
+
+    def test_open_question_blocks_a_fix(self):
+        page, rows = self.build(self.fix)
+        self.assertEqual(rows[0]["Status"], "Needs an answer first")
+        self.assertIn("- [ ] Which towns? (fix 1)", page)
+        self.fix["confirm"][0]["answer"] = "Pueblo and Pueblo West."
+        page, rows = self.build(self.fix)
+        self.assertEqual(rows[0]["Status"], "Ready")
+        self.assertIn("Which towns? Pueblo and Pueblo West.", page)
+        self.assertNotIn("Questions to answer first", page)
+
+    def test_spreadsheet_cannot_run_formulas(self):
+        self.assertEqual(self.build(self.fix)[1][0]["Why"], "'=Claude said Denver.")
+
+    def test_mistakes_are_explained(self):
+        self.fix.update(who="agent", answers=["claude/n99"], check_again=["zz"], done="soon", pages="https://example.com", change="")
+        with self.assertRaises(kit.Problem) as e:
+            self.build(self.fix, self.fix)
+        for part in ("who must be", "claude/n99", "called zz", "must be a date", '"pages" must be a list', 'needs "change"', "twice"):
+            self.assertIn(part, str(e.exception))
+
+    def test_compare(self):
+        self.judge(n01={"identified": True, "facts": {"area": "wrong"}}, c01={"picked": ["Rival Pipes"]})
+        self.results()
+        self.save("fixes.json", json.dumps([dict(self.fix, done="2027-01-15"), dict(self.fix, id="b", check_again=[])]))
+        old, self.dir = self.dir, os.path.join(self.tmp.name, "later")
+        shutil.copytree(old, self.dir)
+        self.edit_questions("best plumber in Pueblo CO for a water heater replacement", "top plumber in Pueblo CO")
+        self.answer("n01", "Yes, Pueblo West.")
+        self.judge(n01={"identified": True, "facts": {"area": "right"}})
+        self.results()
+        with contextlib.redirect_stdout(io.StringIO()):
+            fixes.compare(old, self.dir)
+        page = kit.read_text(self.path("compare.md"))
+        self.assertIn("Service area: wrong | Service area: right | changed", page)
+        self.assertIn("question changed, can't compare", page)
+        self.assertIn("Done 2027-01-15.", page)
+        self.assertIn("Not marked done", page)
 
 
 class Collect(Folder):

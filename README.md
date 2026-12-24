@@ -24,6 +24,15 @@ It also tries to be fair:
 - **Answers about the wrong city don't count.** If you're in Colorado and the assistant suggests companies in St. Louis, that answer is left out of your results.
 - **Being listed isn't the same as being recommended.** "Call them first" counts as picked. "Here are six options I haven't checked" only counts as named.
 
+## What you get
+
+- **A report** in plain words: what AI gets right, what it gets wrong, and what to do first.
+- **A fix list** you can act on. Each fix is its own brief: what to change, why, where, who should do it, and how to tell it's done. Do it yourself, send it to a teammate, or paste it to an AI agent.
+- **The same list as a spreadsheet,** to import into Trello, Asana, Airtable or Google Sheets.
+- **A before-and-after check.** Run the audit again later and see what each fix's questions got both times.
+
+If a fix needs a fact only you know, such as your real hours, it's marked "Needs an answer first." That way nobody, person or agent, has to guess.
+
 ## For Profit or Nonprofit
 
 The method is the same. The questions, facts and sources change. Results are broken out by audience, because a nonprofit can be easy for donors to find and hard for the people it serves.

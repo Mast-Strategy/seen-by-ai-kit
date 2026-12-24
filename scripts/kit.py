@@ -23,7 +23,7 @@ VERDICTS = ("right", "wrong", "missing", "unsure")
 PLACES = ("ok", "elsewhere")
 STAGES = ("Found by name", "Facts right", "Cited", "Named", "Picked")
 MIN_SAMPLE = 5          # fewer answers than this: too few to call a stage solid
-MIN_AUDIENCE = 3  # choose and learn questions per audience
+MIN_AUDIENCE = 3        # choose and learn questions per audience
 SOLID_KNOWN = 0.8       # stages 1 and 2
 SOLID_VISIBLE = 0.2     # stages 3 to 5
 
