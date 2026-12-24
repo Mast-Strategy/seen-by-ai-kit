@@ -1,0 +1,12 @@
+{
+  "name": "Example Community Pantry",
+  "aliases": ["Example Pantry"],
+  "domain": "example.org",
+  "type": "nonprofit",
+  "description": "Free groceries and hot meals for anyone in Dayton, Ohio.",
+  "home": "Dayton, OH",
+  "places": ["Montgomery County", "Kettering", "Ohio"],
+  "serves": "local",
+  "country": "US",
+  "not_confused_with": ["Example Community Center"]
+}

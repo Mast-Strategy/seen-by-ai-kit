@@ -1,0 +1,19 @@
+id,kind,audience,local,question
+c01,choose,homeowner,yes,best plumber in Pueblo CO for a water heater replacement
+c02,choose,homeowner,yes,"my basement is flooding, who can come today in Pueblo Colorado"
+c03,choose,homeowner,yes,affordable plumber Pueblo West
+c04,choose,homeowner,yes,"who should I call about low water pressure in an old house, we're in Pueblo CO"
+c05,choose,homeowner,yes,tankless water heater installer in Pueblo Colorado
+c06,choose,business,yes,plumber for a small restaurant in Pueblo CO
+c07,choose,business,yes,who does backflow testing in Pueblo Colorado
+c08,choose,homeowner,yes,plumber or handyman for a leaking shower valve in Pueblo CO
+l01,learn,homeowner,no,why is my water heater leaking from the bottom
+l02,learn,homeowner,no,how much does it cost to replace a 50 gallon water heater
+l03,learn,homeowner,no,is a tankless water heater worth it with hard water
+l04,learn,homeowner,no,how do I shut off the water to my house
+l05,learn,business,no,how often does a restaurant need its grease trap cleaned
+n01,name,homeowner,yes,does Example Plumbing in Pueblo serve Pueblo West
+n02,name,homeowner,no,how much does Example Plumbing charge for a water heater
+n03,name,homeowner,no,Example Plumbing phone number
+n04,name,homeowner,no,who owns Example Plumbing
+n05,name,homeowner,no,does Example Plumbing take emergency calls at night

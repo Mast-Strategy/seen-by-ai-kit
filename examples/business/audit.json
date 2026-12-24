@@ -1,0 +1,12 @@
+{
+  "name": "Example Plumbing",
+  "aliases": ["Example Plumbing LLC"],
+  "domain": "example.com",
+  "type": "business",
+  "description": "Family-owned plumber in Pueblo, Colorado, for homes and small businesses.",
+  "home": "Pueblo, CO",
+  "places": ["Pueblo West", "Southern Colorado", "Colorado"],
+  "serves": "local",
+  "country": "US",
+  "not_confused_with": ["Example Plumbing Supply"]
+}

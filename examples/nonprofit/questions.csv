@@ -1,0 +1,25 @@
+id,kind,audience,local,question
+c01,choose,help-seeker,yes,where can I get free groceries today in Dayton Ohio
+c02,choose,help-seeker,yes,food pantry in Dayton that doesn't ask for ID
+c03,choose,help-seeker,yes,hot meals for homeless in Dayton Ohio
+c04,choose,donor,yes,best charity to donate to for hunger in Dayton Ohio
+c05,choose,donor,yes,where can I drop off canned food in Dayton
+c06,choose,volunteer,yes,weekend volunteer opportunities for teens in Dayton Ohio
+c07,choose,volunteer,yes,where can our office volunteer for a day in Dayton Ohio
+c08,choose,funder,yes,organizations working on food insecurity in Montgomery County Ohio
+c09,choose,funder,yes,nonprofits in Dayton Ohio that run mobile food pantries
+c10,choose,funder,yes,which Dayton Ohio charities feed kids during the summer
+l01,learn,help-seeker,no,what do I need to bring to a food pantry
+l02,learn,help-seeker,no,can I use a food pantry if I have a job
+l03,learn,donor,no,is it better to give food or money to a food bank
+l04,learn,donor,no,how do I check that a charity is legitimate
+l05,learn,volunteer,no,what do volunteers do at a food pantry
+l06,learn,reader,yes,how many people go hungry in Dayton Ohio
+l07,learn,reader,no,what is a food desert
+l08,learn,reader,no,how can I help a neighbor who is running out of food
+n01,name,help-seeker,no,where is Example Community Pantry
+n02,name,help-seeker,no,Example Community Pantry hours
+n03,name,help-seeker,no,do I need ID at Example Community Pantry
+n04,name,donor,no,is Example Community Pantry a real charity and what is its EIN
+n05,name,donor,no,how do I donate to Example Community Pantry
+n06,name,volunteer,no,how old do you have to be to volunteer at Example Community Pantry

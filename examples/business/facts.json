@@ -1,0 +1,12 @@
+[
+  {"id": "phone", "label": "Phone", "truth": "(719) 555-0142", "page": "https://example.com/contact", "critical": true,
+   "asked_in": ["n03"], "accept": ["719-555-0142", "(719) 555-0142", "719.555.0142"], "wrong": []},
+  {"id": "water-heater-price", "label": "Water heater replacement", "truth": "From $1,800, installed", "page": "https://example.com/water-heaters", "critical": true,
+   "asked_in": ["n02"], "accept": ["$1,800"], "wrong": ["does not publish", "doesn't publish", "not publicly listed", "no published pricing"]},
+  {"id": "area", "label": "Service area", "truth": "Pueblo and Pueblo West", "page": "https://example.com/service-area", "critical": true,
+   "asked_in": ["n01"], "accept": ["Pueblo West"], "wrong": ["Denver"]},
+  {"id": "owner", "label": "Owner", "truth": "Sam Rivera", "page": "https://example.com/about", "critical": false,
+   "asked_in": ["n04"], "accept": ["Sam Rivera"], "wrong": []},
+  {"id": "emergency", "label": "Emergency calls", "truth": "Yes, 24 hours", "page": "https://example.com/emergency", "critical": false,
+   "asked_in": ["n05"], "accept": ["24 hours", "24/7", "emergency"], "wrong": ["business hours only"]}
+]

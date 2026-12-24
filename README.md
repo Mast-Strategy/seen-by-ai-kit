@@ -1,0 +1,64 @@
+# Seen by AI Kit
+
+A free AI search audit for local businesses, service firms, nonprofits and ministries. It shows whether assistants like ChatGPT, Claude, Gemini and Perplexity can find you, get your facts right, and suggest you to the people you serve.
+
+It runs as a [Claude Code](https://claude.com/claude-code) skill. The scoring scripts also work on their own with Python 3.9 or later, with nothing else to install.
+
+## Why another audit tool?
+
+Most tools ask "does AI recommend you?" and give you a score. For a small or young organization that score is usually zero, and a zero doesn't tell you what to do next.
+
+This kit shows where you are on five stages, and which to work on:
+
+| Stage | The question it answers |
+|---|---|
+| 1. Found by name | When someone asks about you by name, does AI know who you are? |
+| 2. Facts right | Does it get your prices, hours, services and people right? |
+| 3. Cited | Does it use your site as a source when nobody has named you? |
+| 4. Named | When it lists organizations like yours, are you on the list? |
+| 5. Picked | Are you one of the ones it actually recommends? |
+
+It also tries to be fair:
+
+- **Each question is scored for what it can show.** If an answer names nobody, you didn't lose a recommendation. You had a chance to be cited.
+- **Wrong-place answers are set aside.** Assistants sometimes guess a city. An answer about St. Louis says nothing about a firm in Colorado.
+- **A hedge isn't a recommendation.** "Start with them" and "here are six I haven't checked" are counted separately.
+
+## Business or nonprofit
+
+The method is the same. The questions, facts and sources change. Results are broken out by audience, because a nonprofit can be easy for donors to find and hard for the people it serves.
+
+- [Business](profiles/business.md): buyers, prices, service area, reviews.
+- [Nonprofit](profiles/nonprofit.md): donors, volunteers, people who need help, and people who read what you publish. Accuracy comes first, because a wrong address or eligibility rule can send someone in need to the wrong place.
+- [Ministry add-on](profiles/ministry.md): service times, beliefs and accountability.
+
+## Install
+
+Put this folder in your Claude Code skills folder:
+
+```bash
+cp -R seen-by-ai-kit ~/.claude/skills/
+```
+
+Then ask Claude: "Run a search audit for example.com."
+
+## What it costs
+
+The kit is free. Asking Claude uses your Claude plan. Other assistants can be asked by hand for free. There's an optional ChatGPT collector that uses the free daily calls from [treg.com](https://treg.com), and it stops when they run out unless you set a spending limit.
+
+## What it can't do
+
+- **Promise a recommendation.** Nobody can. It measures, and points at what's worth fixing.
+- **Give you a permanent score.** Answers change from run to run. Compare the same questions over time.
+- **Do the reading for you without a check.** The scripts leave hints. Someone, you or Claude, reads each answer and decides.
+- **Detect wrong places outside the U.S.** That hint only knows U.S. states and larger cities.
+
+You may know this work as SEO, AEO or GEO. We just call it search.
+
+## The free kit and the paid audit
+
+This kit is the do-it-yourself version. [Mast Strategy](https://maststrategy.com) also sells a done-for-you Seen by AI Audit. You don't need it to use anything here, and the kit won't bring it up in your reports.
+
+## Credits and license
+
+MIT. Built on ideas and one script from [OpenAEO](https://github.com/wespreadjam/openaeo) by Jam. See [CREDITS.md](CREDITS.md).

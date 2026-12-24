@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+# Audits hold client facts and full answers. Keep them out of the public repo.
+search-audit*/

@@ -1,0 +1,14 @@
+[
+  {"id": "address", "label": "Address", "truth": "100 Example St, Dayton, OH", "page": "https://example.org/get-help", "critical": true,
+   "asked_in": ["n01"], "accept": ["100 Example St", "100 Example Street"], "wrong": []},
+  {"id": "hours", "label": "Pantry hours", "truth": "Tuesday and Thursday, 10 a.m. to 2 p.m.", "page": "https://example.org/get-help", "critical": true,
+   "asked_in": ["n02"], "accept": ["Tuesday and Thursday", "Tuesdays and Thursdays"], "wrong": ["Monday through Friday", "Saturday"]},
+  {"id": "eligibility", "label": "Who can come", "truth": "Anyone. No ID needed", "page": "https://example.org/get-help", "critical": true,
+   "asked_in": ["n03"], "accept": ["no ID", "ID is not required", "without ID"], "wrong": ["must bring ID", "proof of income", "ID is required"]},
+  {"id": "ein", "label": "EIN", "truth": "00-0000000", "page": "https://example.org/give", "critical": true,
+   "asked_in": ["n04"], "accept": ["00-0000000"], "wrong": []},
+  {"id": "donate", "label": "Donation page", "truth": "example.org/give", "page": "https://example.org/give", "critical": true,
+   "asked_in": ["n05"], "accept": ["example.org/give"], "wrong": []},
+  {"id": "volunteer-age", "label": "Volunteer age", "truth": "14 and up", "page": "https://example.org/volunteer", "critical": false,
+   "asked_in": ["n06"], "accept": ["14 and up", "14 and older", "at least 14"], "wrong": ["18 and older", "at least 18"]}
+]
