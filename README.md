@@ -34,13 +34,21 @@ The method is the same. The questions, facts and sources change. Results are bro
 
 ## Install
 
-Put this folder in your Claude Code skills folder:
+You need [Claude Code](https://claude.com/claude-code), Git, and Python 3.9 or later. This downloads the kit into your Claude Code skills folder:
 
 ```bash
-cp -R seen-by-ai-kit ~/.claude/skills/
+git clone https://github.com/Mast-Strategy/seen-by-ai-kit.git ~/.claude/skills/seen-by-ai-kit
 ```
 
-Then ask Claude: "Run a search audit for example.com."
+No Git? On GitHub, choose **Code**, then **Download ZIP**. Unzip it, rename the folder to `seen-by-ai-kit`, and move it into `~/.claude/skills/`.
+
+Start a new Claude Code session in the folder where you want the audit saved, and ask: "Run a search audit for example.com."
+
+To get the latest version later:
+
+```bash
+git -C ~/.claude/skills/seen-by-ai-kit pull
+```
 
 ## What it costs
 
