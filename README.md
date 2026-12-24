@@ -20,15 +20,15 @@ This kit shows where you are on five stages, and which to work on:
 
 It also tries to be fair:
 
-- **Each question is scored for what it can show.** If an answer names nobody, you didn't lose a recommendation. You had a chance to be cited.
-- **Wrong-place answers are set aside.** Assistants sometimes guess a city. An answer about St. Louis says nothing about a firm in Colorado.
-- **A hedge isn't a recommendation.** "Start with them" and "here are six I haven't checked" are counted separately.
+- **You only lose a recommendation when someone else gets one.** Ask "why is my water heater leaking?" and the answer may not name any company. That isn't counted against you. The kit checks whether your site was used as a source instead.
+- **Answers about the wrong city don't count.** If you're in Colorado and the assistant suggests companies in St. Louis, that answer is left out of your results.
+- **Being listed isn't the same as being recommended.** "Call them first" counts as picked. "Here are six options I haven't checked" only counts as named.
 
-## Business or nonprofit
+## For Profit or Nonprofit
 
 The method is the same. The questions, facts and sources change. Results are broken out by audience, because a nonprofit can be easy for donors to find and hard for the people it serves.
 
-- [Business](profiles/business.md): buyers, prices, service area, reviews.
+- [For profit](profiles/business.md): buyers, prices, service area, reviews.
 - [Nonprofit](profiles/nonprofit.md): donors, volunteers, people who need help, and people who read what you publish. Accuracy comes first, because a wrong address or eligibility rule can send someone in need to the wrong place.
 - [Ministry add-on](profiles/ministry.md): service times, beliefs and accountability.
 
